@@ -1,12 +1,12 @@
-# Tool Cii — Flow Studio v1.1.3 (29/12/2026)
+# Tool Cii — Flow Studio v1.1.4 (30/12/2026)
 
 ## Tải bản mới nhất (Windows 64-bit)
 
-- **Tải trực tiếp bản mới nhất (`v1.1.3`):** [Tool-Cii-Windows-x64.zip](https://github.com/dinhngocbk-rgb/tool-cii-releases/releases/latest/download/Tool-Cii-Windows-x64.zip)
+- **Tải trực tiếp bản mới nhất (`v1.1.4`):** [Tool-Cii-Windows-x64.zip](https://github.com/dinhngocbk-rgb/tool-cii-releases/releases/latest/download/Tool-Cii-Windows-x64.zip)
 - **Trang chi tiết phiên bản:** https://github.com/dinhngocbk-rgb/tool-cii-releases/releases/latest
 
-## Điểm mới trên v1.1.3 (29/12/2026)
+## Điểm mới trên v1.1.4 (30/12/2026)
 
-- **Mặc định Chuẩn Muse Video 2.0 Khóa Mặt (`@Image1..N`):** Gắn trực tiếp mã neo `@Image1`, `@Image2`... cho từng ảnh thả tay và từng nhân vật `@tag` theo đúng thứ tự xuất hiện, giúp cả clip ngắn **5s–10s** lẫn **30s** đều khóa chuẩn nét mặt gốc.
-- **Công tắc `🎬 Phim điện ảnh` tùy chọn:** Bổ sung ngay trên thanh Flow và khung Tạo hàng loạt khi muốn bật thêm lớp chỉ đạo góc máy và cắt cảnh điện ảnh chi tiết.
-- **Hỗ trợ nạp đủ 8 ảnh tham chiếu/cảnh** và cập nhật tự động ngay trong ứng dụng.
+- **Giao diện Sáng tạo Flow tối giản sạch gọn:** Thu gọn nút mở bảng cấu hình thành biểu tượng nhỏ cạnh nút **Đã kích hoạt** góc phải trên, không hiển thị tên tài khoản trên thẻ video và lược bỏ tab `Video tham chiếu` cùng ô `Phim điện ảnh` (luôn chạy chuẩn **Muse 2.0 Khóa Mặt** mặc định).
+- **Hiển thị rõ `% tạo video` theo thời gian thực** ngay trên khung chờ và góc thẻ.
+- **Sửa khung thẻ video hiện đủ trọn vẹn 4 nút (`⬇ Lưu` · `🔍 Phóng to` · `↻ Tạo lại` · `🗑 Xóa`)** không bị khuất mép phải ở mọi kích thước cửa sổ.
